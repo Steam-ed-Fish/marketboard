@@ -1,43 +1,13 @@
 [
   {
     "type": "briefing",
-    "date": "04/12/2026",
-    "time": "22:54",
-    "event": "Weekly Market Review",
-    "title": "Weekly Market Review",
-    "text": "BOTTOM LINE — Gold and industrials led; semis cracked Friday on a weak payrolls print.\n\nThe week built gains in real assets and cyclicals, then gave back a chunk Friday when November nonfarm payrolls printed -0.6K versus +9K expected and semis rolled over. Silver (+5.89%) and gold (+3.74%) were the week's cleanest winners while financials (-1.24%) lagged and mega-cap tech stalled. The dominant driver was positioning out of crowded AI hardware into硬 assets, not any single macro event.\n\nINDICES — IWM +0.73%, QQQ +0.53%, DIA -0.01%, SPY -0.03%. Small beat large by 0.20pp — mid-caps (IJH +1.50%) did the heavy lifting. VIX 18.5, up Friday (VIXY +7.16% on the day). Biggest cross-asset move: silver +5.89% WTD, with TLT +0.80% Friday as yields eased. SPY and QQQ both sit below their 200-day MAs.\n\nSECTORS & ROTATION — XLI Industrials +3.07%, XLE Energy +2.01%, XLU Utilities +1.55%, XLB Materials +0.84%, XLV Health Care +0.64%, XLC Comm +0.51%, XLRE Real Estate +0.50%, XLK Tech +0.41%, XLY Cons Disc -0.02%, XLP Staples -0.06%, XLF Financials -1.24%. Top industries: CIBR +14.11% and DRAM +12.40%; bottom KRE -5.09% and IBIT -18.64%. Money went into SPY (+$2.77B) and RSP (+$1.25B, 92nd pctile) while QQQ bled -$5.51B (0p) and DRAM -$822M. Rotation state: high-to-low rotation, AI hardware fading.\n\nDRIVERS — Friday's -0.6K payrolls vs +9K forecast, with unemployment ticking to 4.0% and average hourly earnings cooling to 0.2% m/m, knocked the growth complex: SOXX -6.59% on the day and AMD -8.01%, ORCL -9.44%, AVGO -7.82%. Yet SOXX still finished the week +2.63% — the damage was a one-day unwind of a strong Mon–Thu. Energy and silver absorbed flows (SLV +5.89%, XLE +2.01%), while bitcoin proxies collapsed (IBIT -18.64%, 2.2x volume). Breadth held: 279 advancers, 64% above the 50DMA.\n\nWHAT'S NEXT — Watch whether Friday's semi reversal follows through; SOXX gave back a week of gains in one session with QQQ IV at 25.9% and skew +11.9%, so hedging is bid. The Dec 9 FOMC is the week's binary — Polymarket prices 54% for a January hike, so a hawkish surprise hits the growth complex hardest. Financials at -1.24% with KRE -5.09% are the group at an inflection if the curve steepens.\n━━━━━━ 晨会素材 SPEECH BRIEFING ━━━━━━\n\n① 波动率\n  • VIX: 18.46  (vs20MA -21.1%)\n  • VXN: 26.46  (vs20MA -18.8%)\n  • VIXEQ: 45.71  (vs20MA -1.2%)\n  • VVIX: 88.18  (vs20MA -19.1%)\n  • SKEW: 152.23  (1d -1.8%)\n\n② 指数相对强弱\n  • 最强: RSP -0.07%\n  • 最弱: SOXX -6.59%\n  • 大盘vs平权: SPY -1.50% vs RSP -0.07% → 平权领先1.43pp\n  • 成交量 SPY: 0.87x\n  • 成交量 QQQ: 0.89x\n\n③ Mega Cap (>$1T)\n  • 涨: ANT +4.10%, LLY +2.38%, WMT +0.57%\n  • 跌: AAPL -0.28%, META -0.29%, AMZN -1.65%, GOOGL -2.17%, TSLA -3.32%, MSFT -3.66%, SPCX -4.85%, NVDA -7.81%, AVGO -7.82%\n  • 整体: 3/13收涨\n\n④ 利率水位\n  • US2Y: 4.80%  US10Y: 5.02%  US30Y: 5.37%\n  • 10y-2y利差: +0.22\n  • 定性: 30y站上5.2% (关键高位)\n\n⑤ 科技与动量\n  • 半导体: SOXX -6.59%, SMH -6.05%\n  • 存储: DRAM -5.25%, MU -4.47%\n  • 光通信: LITE -5.68%, AAOI -10.24%, FOTO -7.48%\n  • 软件/AI: IGV -1.30%, AIQ -2.75%, CIBR +0.66%\n\n⑥ 板块主题群\n  • 领涨: XLV(医疗) +1.57%, XLRE(地产) +1.07%, XLP(必需消费) +1.00%\n  • 领跌: XLY(可选消费) -0.68%, XLI(工业) -0.96%, XLK(科技) -3.76%\n\n⑦ 个股催化\n  (见上方简报 SIGNALS & WATCH 区的movers)\n\n⑧ 资金面 (5日净流入/流出 = 机构净买卖)\n  • 净流入: SPY +2768M, RSP +1247M, XLY +704M\n  • 净流出: QQQ -5507M, IWM -2343M, XLF -826M\n\n⑨ 金银/比特币\n  • 金(GLD) +1.19%  银(SLV) +0.46%\n  • BTC: $45,805  (1d -13.18%)\n  • IBIT: $27.55  (1d -7.15%)",
-    "generated_at": "2026-12-04T22:54:04Z",
-    "duration_s": 4.3
-  },
-  {
-    "date": "2026-11-21",
-    "time": "13:00 ET",
-    "event": "Total U.S. oil rigs for the week",
-    "star": 3,
-    "forecast": null,
-    "previous": "463",
-    "actual": "469",
-    "released": true
-  },
-  {
-    "date": "2026-11-23",
-    "time": "09:45 ET",
-    "event": "U.S. S&P Global Manufacturing PMI Preliminary Value",
-    "star": 3,
-    "forecast": "54.5",
-    "previous": "54.9",
-    "actual": "54.5",
-    "released": true
-  },
-  {
-    "date": "2026-11-23",
-    "time": "09:45 ET",
-    "event": "U.S. S&P Global Services PMI Preliminary Value",
-    "star": 3,
-    "forecast": "55.6",
-    "previous": "56.1",
-    "actual": "54.7",
-    "released": true
+    "date": "07/12/2026",
+    "time": "22:23",
+    "event": "Daily Intelligence Briefing",
+    "title": "Daily Market Briefing",
+    "text": "BOTTOM LINE — Chip wreck, narrow tape, defensives bid.\nSOXX -4.17% and TSLA -10.36% drove a tech-led slide while XLC +1.74% and XLV -0.02% held; Nov payrolls printed -0.6K vs 9K forecast, cementing the dovish macro backdrop into Dec 9 FOMC. Protection is being bought (SPY PCR 2.13), flows are rotating out of QQQ (-$3,895mm, 2nd pctile) into RSP (+$1,353mm, 92p) — a de-risking and de-concentration day, not a macro shock.\n\nINDICES — VIX 21.7, up from a 23.2 20d avg, still under it.\nDIA -0.62%, SPY -0.95%, IWM -1.58%, QQQ -1.57%, SOXX -4.17%. Large > small by 0.56pp. Biggest cross-asset move: USO -2.24% (oil, 20d -8.72%); TLT +0.15% the lone green. SPY and QQQ both BELOW the 200-day MA — CTA sell trigger active.\n\nVOLUME & BREADTH — SPY 0.7x, QQQ 0.8x; both light.\nSelling came on thin participation — not distribution, but no accumulation either. Gaining attention: XLC 1.2x, XLY 1.1x, IHI 2.2x; ignored: XLP 0.6x, QQQE 0.5x, TAN 0.2x. Breadth diverges hard: 133/365 advancers (27%), up/down volume 0.39, 61% above 50DMA but only 57% above 200DMA, 22 new highs vs 18 lows. Participation does not confirm the index — narrow tape, chip drag.\n\nSECTORS & ROTATION — XLC Comms +1.74%, XLV Healthcare -0.02%, XLP Staples -0.18%, XLF Financials -0.35%, XLRE Real Estate -0.38%, XLU Utilities -0.56%, XLE Energy -0.67%, XLB Materials -1.65%, XLY Discretionary -2.18%, XLI Industrials -2.19%, XLK Technology -2.23%\nIndustries: KWEB +2.19% and GXC +1.15% led, DRAM -6.32% and WGMI -5.04% lagged. Flows show XLK +$1,226mm (100p) and XLY +$434mm (94p) still pulling money in even as XLK was worst on price — buying the dip, while XLF bled -$719mm (17p) against its middling price. Money is moving out of chips and discretionary (SMH -$3,418mm, 0p) into China tech and defensives/healthcare. Rotation state: AI hardware fading / high-to-low rotation.\n\nPOSITIONING — SPY PCR 2.13 (heavy protection), QQQ 1.34; skew ~+12% both — fear priced.\nQQQ ATM IV 38.6% vs SPY 24.7% confirms chip-led stress. VIX 21.7 below its 23.2 20d MA — surface calm under a protected tape; MOVE flat at 0.0 (no bond stress). VIXEQ 47.8 vs VIX 21.7 — wide spread = high single-stock dispersion, correlated macro not the driver.\n\nCROSS-ASSET — Oil -2.24% and silver -1.99% sold with chips; TLT +0.15% the safe haven bid.\nDollar -0.27% (UUP) despite the risk-off — mild, but no haven bid in USD, consistent with dovish payrolls. Next FOMC Dec 9, 2026; Polymarket prices 54% for a 25bp hike at January (-8pp in 5 days) vs 42% no change — hike odds fading.\n\nSIGNALS & WATCH — Fear & Greed 59.6, Neutral.\nTSLA -10.36% on 2.3x volume — distribution, the day's dominant single-name drag. TSLA -10.36%, VRT -8.76%, GEV -6.85% the top movers; SMH -3.96% and DRAM -6.32% the worst 20d momentum laggards. Vol spike: TSLA 2.3x (down), IHI 2.2x (up into defensives — accumulation). Watch: SOXX (below 200d, needs a reclaim), TLT (haven bid absent in USD, watching the Dec 9 10Y auction), and XLC at 1.2x volume — the one group with both price and flow behind it.\n━━━━━━ 晨会素材 SPEECH BRIEFING ━━━━━━\n\n① 波动率\n  • VIX: 21.67  (vs20MA -6.4%)\n  • VXN: 30.33  (vs20MA -5.7%)\n  • VIXEQ: 47.75  (vs20MA +3.1%)\n  • VVIX: 101.44  (vs20MA -5.5%)\n  • SKEW: 146.93  (1d -3.5%)\n\n② 指数相对强弱\n  • 最强: DIA -0.62%\n  • 最弱: SOXX -4.17%\n  • 大盘vs平权: SPY -0.95% vs RSP -0.91% → 平权领先0.04pp\n  • 成交量 SPY: 0.67x\n  • 成交量 QQQ: 0.70x\n\n③ Mega Cap (>$1T)\n  • 涨: META +3.98%, MSFT +1.90%, AAPL +1.04%, GOOGL +0.83%, LLY +0.31%, AMZN +0.29%\n  • 跌: AVGO -2.19%, SPCX -2.89%, NVDA -5.72%, ANT -8.19%, TSLA -10.36%\n  • 整体: 6/12收涨\n\n④ 利率水位\n  • US2Y: 4.79%  US10Y: 5.00%  US30Y: 5.36%\n  • 10y-2y利差: +0.20\n  • 定性: 30y站上5.2% (关键高位)\n\n⑤ 科技与动量\n  • 半导体: SOXX -4.17%, SMH -3.96%\n  • 存储: DRAM -6.32%, MU -6.73%\n  • 光通信: LITE -4.43%, AAOI -9.68%, FOTO -4.19%\n  • 软件/AI: IGV -2.14%, AIQ -2.06%, CIBR -3.44%\n\n⑥ 板块主题群\n  • 领涨: XLC(通讯) +1.74%, XLV(医疗) -0.02%, XLP(必需消费) -0.18%\n  • 领跌: XLY(可选消费) -2.18%, XLI(工业) -2.19%, XLK(科技) -2.23%\n\n⑦ 个股催化\n  (见上方简报 SIGNALS & WATCH 区的movers)\n\n⑧ 资金面 (5日净流入/流出 = 机构净买卖)\n  • 净流入: RSP +1353M, XLK +1226M, SOXX +941M\n  • 净流出: QQQ -3895M, SMH -3418M, SPY -2876M\n\n⑨ 金银/比特币\n  • 金(GLD) -0.15%  银(SLV) -1.99%\n  • BTC: $47,654  (1d +2.72%)\n  • IBIT: $26.96  (1d -2.14%)",
+    "generated_at": "2026-12-07T22:23:12Z",
+    "duration_s": 6.5
   },
   {
     "date": "2026-11-24",
@@ -494,7 +464,7 @@
     "time": "08:30 ET",
     "event": "U.S. Trade Balance",
     "star": 3,
-    "forecast": "-1190",
+    "forecast": "-1193",
     "previous": "-1050",
     "actual": null,
     "released": false
@@ -506,15 +476,15 @@
     "star": 3,
     "forecast": null,
     "previous": "3.91",
-    "actual": null,
-    "released": false
+    "actual": "3.5",
+    "released": true
   },
   {
     "date": "2026-12-09",
     "time": "10:00 ET",
     "event": "U.S. Existing Home Sales, Annualized Total",
     "star": 3,
-    "forecast": "370",
+    "forecast": "365",
     "previous": "375",
     "actual": null,
     "released": false
@@ -594,7 +564,7 @@
     "time": "08:30 ET",
     "event": "US Seasonally Adjusted CPI Month-on-Month",
     "star": 3,
-    "forecast": "0.00",
+    "forecast": "-0.1",
     "previous": "0.40",
     "actual": null,
     "released": false
@@ -614,7 +584,7 @@
     "time": "08:30 ET",
     "event": "U.S. Unadjusted CPI Year-on-Year Rate",
     "star": 3,
-    "forecast": "3.80",
+    "forecast": "3.7",
     "previous": null,
     "actual": null,
     "released": false
@@ -634,7 +604,7 @@
     "time": "08:30 ET",
     "event": "U.S. Initial Jobless Claims for the Week",
     "star": 3,
-    "forecast": null,
+    "forecast": "19",
     "previous": "18.1",
     "actual": null,
     "released": false
@@ -645,7 +615,7 @@
     "event": "U.S. EIA Natural Gas Inventories for the Week",
     "star": 3,
     "forecast": null,
-    "previous": null,
+    "previous": "-240",
     "actual": null,
     "released": false
   },
@@ -666,6 +636,46 @@
     "star": 3,
     "forecast": null,
     "previous": "470",
+    "actual": null,
+    "released": false
+  },
+  {
+    "date": "2026-12-15",
+    "time": "08:15 ET",
+    "event": "U.S. ADP Employment Change for the Week",
+    "star": 3,
+    "forecast": null,
+    "previous": null,
+    "actual": null,
+    "released": false
+  },
+  {
+    "date": "2026-12-15",
+    "time": "08:30 ET",
+    "event": "New York Fed Manufacturing Index",
+    "star": 3,
+    "forecast": null,
+    "previous": "7.8",
+    "actual": null,
+    "released": false
+  },
+  {
+    "date": "2026-12-15",
+    "time": "08:30 ET",
+    "event": "US PPI Month-over-Month",
+    "star": 3,
+    "forecast": null,
+    "previous": "0.30",
+    "actual": null,
+    "released": false
+  },
+  {
+    "date": "2026-12-15",
+    "time": "08:30 ET",
+    "event": "US PPI Year-on-Year Rate",
+    "star": 3,
+    "forecast": null,
+    "previous": "6.50",
     "actual": null,
     "released": false
   }
