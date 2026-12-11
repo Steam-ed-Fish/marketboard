@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "sources": {
     "cme": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
     "bls_unemployment": "https://www.bls.gov/news.release/empsit.nr0.htm",
@@ -10,16 +10,16 @@
   "market": {
     "next_fomc_date": "2026-12-09",
     "next_fomc_label": "Dec 9, 2026",
-    "rate_hold_pct": 0.0,
+    "rate_hold_pct": 100.0,
     "rate_cut_pct": 0.0,
-    "rate_hike_pct": 100.0,
+    "rate_hike_pct": 0.0,
     "current_rate": "3.50%–3.75%",
     "cpi": 3.5,
     "cpi_month": "June 2026",
     "unemployment": 4.2,
     "unemployment_month": "June 2026",
     "bls_cpi_updated": "2026-07-15",
-    "cme_updated": "2026-12-11",
+    "cme_updated": "2026-12-12",
     "bls_unemp_updated": "2026-07-15",
     "rate_prob_source": "ZQ futures (approx)"
   },
@@ -229,6 +229,13 @@
       "bio_url": "https://www.federalreserve.gov/aboutthefed/bios/board/cook.htm",
       "speeches": [
         {
+          "date": "2026-12-11",
+          "event": "Cook, Continuous Improvement in Financial Stability Analysis",
+          "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+          "brief_summary": "Speech At the New York Association for Business Economics, New York, New York",
+          "detailed_summary": ""
+        },
+        {
           "date": "2026-11-20",
           "event": "Cook, The U.S. Economy in Global Context",
           "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
@@ -255,13 +262,6 @@
           "url": "https://www.federalreserve.gov/newsevents/speech/cook20260805a.htm",
           "brief_summary": "Governor Cook views inflation as too high after five years above target but sees disinflationary forces potentially easing pressure without rate increases needed immediately.",
           "detailed_summary": "Cook assessed U.S. economic resilience with solid growth, stable labor market (4.2% unemployment, low-hire/low-fire environment), and modest inflation improvement in June. PCE inflation at 3.7% nearly doubles the 2% FOMC target, driven by Middle East energy costs and AI infrastructure spending. While prepared to raise rates if necessary, Cook cited three evolving disinflationary forces—tariff effects cycling out, expected oil price declines, and AI-related supply chain adjustments—supporting a cautious hold. She emphasized urgency given five years of above-target inflation risks entrenchment in wage-setting behavior."
-        },
-        {
-          "date": "2026-07-15",
-          "event": "Cook, Economic Outlook",
-          "url": "https://www.federalreserve.gov/newsevents/speech/cook20260715a.htm",
-          "brief_summary": "Governor Cook emphasizes persistent inflation above the 2% target remains the primary concern, outweighing employment risks, warranting continued focus on price stability.",
-          "detailed_summary": "Cook highlights that 12-month inflation stands at 3.7%, remaining 1.7 percentage points above the Federal Reserve's 2% target despite recent softer CPI and PPI reports. While the labor market remains stable with unemployment at 4.2% and moderate payroll growth, she notes inflation risks have shifted to outweigh employment risks due to resilient GDP growth (2.0% in 2025, 2.2% forecast for 2026), booming productivity, and unexpected price pressures from Middle East conflicts and AI infrastructure spending. Core goods prices are rising at a striking 5% annual pace, well above pre-pandemic trends, indicating inflation persistence extends beyond energy prices alone."
         }
       ]
     },
