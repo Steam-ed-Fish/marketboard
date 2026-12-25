@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-25T22:11:01.199605Z",
+  "built_at": "2026-12-25T22:41:27.822971Z",
   "groups": {
     "Indices": [
       {
@@ -1164,7 +1164,7 @@
         "rs_chart": null,
         "long": [],
         "short": [],
-        "abc": "B",
+        "abc": "C",
         "stage": 4,
         "breadth": {
           "above_20": 6,
@@ -34877,17 +34877,17 @@
   },
   "industries_sector_charts": {
     "Energy": "data/charts/vol_IndSec_Energy.png",
-    "Health Care": "data/charts/vol_IndSec_Health_Care.png",
-    "Consumer Discretionary": "data/charts/vol_IndSec_Consumer_Discretionary.png",
-    "Information Technology": "data/charts/vol_IndSec_Information_Technology.png",
-    "Utilities": "data/charts/vol_IndSec_Utilities.png",
     "Commodities": "data/charts/vol_IndSec_Commodities.png",
     "Emerging Markets": "data/charts/vol_IndSec_Emerging_Markets.png",
-    "Broad Market": "data/charts/vol_IndSec_Broad_Market.png",
     "Materials": "data/charts/vol_IndSec_Materials.png",
     "Real Estate": "data/charts/vol_IndSec_Real_Estate.png",
+    "Information Technology": "data/charts/vol_IndSec_Information_Technology.png",
     "Industrials": "data/charts/vol_IndSec_Industrials.png",
-    "Financials": "data/charts/vol_IndSec_Financials.png"
+    "Consumer Discretionary": "data/charts/vol_IndSec_Consumer_Discretionary.png",
+    "Utilities": "data/charts/vol_IndSec_Utilities.png",
+    "Health Care": "data/charts/vol_IndSec_Health_Care.png",
+    "Financials": "data/charts/vol_IndSec_Financials.png",
+    "Broad Market": "data/charts/vol_IndSec_Broad_Market.png"
   },
   "industries_sector_rs_charts": {},
   "etf_flow": {
