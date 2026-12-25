@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-24T22:41:24.626110Z",
+  "built_at": "2026-12-25T22:11:01.199605Z",
   "groups": {
     "Indices": [
       {
@@ -1164,7 +1164,7 @@
         "rs_chart": null,
         "long": [],
         "short": [],
-        "abc": "C",
+        "abc": "B",
         "stage": 4,
         "breadth": {
           "above_20": 6,
@@ -1276,7 +1276,7 @@
         "rs_chart": null,
         "long": [],
         "short": [],
-        "abc": "C",
+        "abc": "A",
         "stage": 2,
         "breadth": {
           "above_20": 3,
@@ -20543,13 +20543,13 @@
     }
   ],
   "fear_greed": {
-    "score": 60.0,
+    "score": 60.6,
     "sentiment": "Greed",
     "components": {
       "volatility": {
-        "score": 93.2,
+        "score": 97.2,
         "label": "VIX Volatility",
-        "detail": "VIX 15.7 (52wk: 14.2–35.9)"
+        "detail": "VIX 14.8 (52wk: 14.2–35.9)"
       },
       "trend": {
         "score": 56.2,
@@ -22582,27 +22582,23 @@
       "target_lower": 4.0,
       "target_upper": 4.25,
       "next_fomc_date": "2027-01-27",
-      "next_fomc_days": 34,
+      "next_fomc_days": 33,
       "speeches": [],
       "hawk_dove_score": null,
       "market_implied_cuts": null
     },
     "vix_term": {
-      "vix": 15.68,
-      "vix9d": 12.75,
-      "vix3m": 19.16,
-      "vix6m": 21.53,
-      "spread_1m_3m": -3.48,
-      "ratio_1m_3m": 0.8184,
+      "vix": 14.82,
+      "vix9d": 11.71,
+      "vix3m": 18.71,
+      "vix6m": 21.14,
+      "spread_1m_3m": -3.89,
+      "ratio_1m_3m": 0.7921,
       "regime": "contango_deep",
       "regime_label_en": "Deep Contango",
       "regime_label_zh": "深度Contango · 极度平静",
       "last_backwardation": "2026-11-25",
       "spread_history": [
-        {
-          "t": "2026-08-20",
-          "v": -3.05
-        },
         {
           "t": "2026-08-21",
           "v": -3.37
@@ -22950,24 +22946,28 @@
         {
           "t": "2026-12-23",
           "v": -3.48
+        },
+        {
+          "t": "2026-12-24",
+          "v": -3.89
         }
       ],
       "curve": [
         {
           "label": "9D",
-          "value": 12.75
+          "value": 11.71
         },
         {
           "label": "1M",
-          "value": 15.68
+          "value": 14.82
         },
         {
           "label": "3M",
-          "value": 19.16
+          "value": 18.71
         },
         {
           "label": "6M",
-          "value": 21.53
+          "value": 21.14
         }
       ]
     },
@@ -22980,14 +22980,10 @@
           "metric": "tech risk premium",
           "a": "^VXN",
           "b": "^VIX",
-          "value": 5.39,
-          "vs_20d": -2.29,
+          "value": 5.32,
+          "vs_20d": -2.11,
           "read": "tech vs broad elevated",
           "history": [
-            {
-              "t": "2026-08-20",
-              "v": 7.25
-            },
             {
               "t": "2026-08-21",
               "v": 6.85
@@ -23335,6 +23331,10 @@
             {
               "t": "2026-12-23",
               "v": 5.39
+            },
+            {
+              "t": "2026-12-24",
+              "v": 5.32
             }
           ]
         },
@@ -23345,14 +23345,10 @@
           "metric": "small-cap risk premium",
           "a": "^RVX",
           "b": "^VIX",
-          "value": 1.57,
-          "vs_20d": 0.37,
+          "value": 1.8,
+          "vs_20d": 0.52,
           "read": "small-cap vs broad normal",
           "history": [
-            {
-              "t": "2026-08-20",
-              "v": 4.03
-            },
             {
               "t": "2026-08-21",
               "v": 3.92
@@ -23700,6 +23696,10 @@
             {
               "t": "2026-12-23",
               "v": 1.57
+            },
+            {
+              "t": "2026-12-24",
+              "v": 1.8
             }
           ]
         },
@@ -23710,14 +23710,10 @@
           "metric": "implied dispersion",
           "a": "^VIXEQ",
           "b": "^VIX",
-          "value": 22.09,
-          "vs_20d": -0.7,
+          "value": 22.26,
+          "vs_20d": -0.47,
           "read": "extreme dispersion / stock-pickers' tape",
           "history": [
-            {
-              "t": "2026-08-20",
-              "v": 22.4
-            },
             {
               "t": "2026-08-21",
               "v": 22.84
@@ -24065,6 +24061,10 @@
             {
               "t": "2026-12-23",
               "v": 22.09
+            },
+            {
+              "t": "2026-12-24",
+              "v": 22.26
             }
           ]
         },
@@ -24075,14 +24075,10 @@
           "metric": "regime uncertainty",
           "a": "^VVIX",
           "b": null,
-          "value": 81.53,
-          "vs_20d": -17.0,
+          "value": 79.12,
+          "vs_20d": -18.0,
           "read": "vol regime suppressed",
           "history": [
-            {
-              "t": "2026-08-18",
-              "v": 92.87
-            },
             {
               "t": "2026-08-19",
               "v": 86.53
@@ -24438,16 +24434,20 @@
             {
               "t": "2026-12-23",
               "v": 81.53
+            },
+            {
+              "t": "2026-12-24",
+              "v": 79.12
             }
           ]
         }
       ],
       "as_of_points": {
-        "^VIX": 15.68,
-        "^VXN": 21.07,
-        "^RVX": 17.25,
-        "^VIXEQ": 37.77,
-        "^VVIX": 81.53
+        "^VIX": 14.82,
+        "^VXN": 20.14,
+        "^RVX": 16.62,
+        "^VIXEQ": 37.08,
+        "^VVIX": 79.12
       }
     }
   },
@@ -24456,17 +24456,13 @@
       {
         "name": "VIX",
         "desc": "S&P 500",
-        "current": 15.68,
-        "ma20": 21.34,
-        "vs_ma": -26.5,
+        "current": 14.82,
+        "ma20": 20.74,
+        "vs_ma": -28.5,
         "hi52": 35.89,
         "lo52": 14.21,
-        "pct52": 6.8,
+        "pct52": 2.8,
         "history": [
-          {
-            "t": "2026-08-20",
-            "v": 16.01
-          },
           {
             "t": "2026-08-21",
             "v": 15.13
@@ -24822,13 +24818,13 @@
           {
             "t": "2026-12-23",
             "v": 15.68
+          },
+          {
+            "t": "2026-12-24",
+            "v": 14.82
           }
         ],
         "ma_history": [
-          {
-            "t": "2026-08-20",
-            "v": 16.18
-          },
           {
             "t": "2026-08-21",
             "v": 16.0
@@ -24851,7 +24847,7 @@
           },
           {
             "t": "2026-08-28",
-            "v": 15.25
+            "v": 15.24
           },
           {
             "t": "2026-08-31",
@@ -25027,7 +25023,7 @@
           },
           {
             "t": "2026-10-29",
-            "v": 16.79
+            "v": 16.8
           },
           {
             "t": "2026-10-30",
@@ -25184,6 +25180,10 @@
           {
             "t": "2026-12-23",
             "v": 21.34
+          },
+          {
+            "t": "2026-12-24",
+            "v": 20.74
           }
         ]
       },
@@ -25924,17 +25924,13 @@
       {
         "name": "VXN",
         "desc": "Nasdaq 100",
-        "current": 21.07,
-        "ma20": 29.09,
-        "vs_ma": -27.6,
+        "current": 20.14,
+        "ma20": 28.17,
+        "vs_ma": -28.5,
         "hi52": 45.25,
         "lo52": 17.2,
-        "pct52": 13.8,
+        "pct52": 10.5,
         "history": [
-          {
-            "t": "2026-08-18",
-            "v": 22.56
-          },
           {
             "t": "2026-08-19",
             "v": 22.04
@@ -26290,13 +26286,13 @@
           {
             "t": "2026-12-23",
             "v": 21.07
+          },
+          {
+            "t": "2026-12-24",
+            "v": 20.14
           }
         ],
         "ma_history": [
-          {
-            "t": "2026-08-18",
-            "v": 24.92
-          },
           {
             "t": "2026-08-19",
             "v": 24.69
@@ -26471,7 +26467,7 @@
           },
           {
             "t": "2026-10-20",
-            "v": 22.26
+            "v": 22.25
           },
           {
             "t": "2026-10-21",
@@ -26495,7 +26491,7 @@
           },
           {
             "t": "2026-10-28",
-            "v": 23.6
+            "v": 23.61
           },
           {
             "t": "2026-10-29",
@@ -26652,23 +26648,23 @@
           {
             "t": "2026-12-23",
             "v": 29.09
+          },
+          {
+            "t": "2026-12-24",
+            "v": 28.17
           }
         ]
       },
       {
         "name": "RVX",
         "desc": "Russell 2000",
-        "current": 17.25,
-        "ma20": 22.61,
-        "vs_ma": -23.7,
+        "current": 16.62,
+        "ma20": 22.02,
+        "vs_ma": -24.5,
         "hi52": 37.42,
-        "lo52": 17.25,
+        "lo52": 16.62,
         "pct52": 0.0,
         "history": [
-          {
-            "t": "2026-08-18",
-            "v": 19.3
-          },
           {
             "t": "2026-08-19",
             "v": 18.24
@@ -27024,13 +27020,13 @@
           {
             "t": "2026-12-23",
             "v": 17.25
+          },
+          {
+            "t": "2026-12-24",
+            "v": 16.62
           }
         ],
         "ma_history": [
-          {
-            "t": "2026-08-18",
-            "v": 20.15
-          },
           {
             "t": "2026-08-19",
             "v": 20.01
@@ -27101,7 +27097,7 @@
           },
           {
             "t": "2026-09-14",
-            "v": 19.44
+            "v": 19.43
           },
           {
             "t": "2026-09-15",
@@ -27209,7 +27205,7 @@
           },
           {
             "t": "2026-10-21",
-            "v": 21.11
+            "v": 21.1
           },
           {
             "t": "2026-10-22",
@@ -27297,7 +27293,7 @@
           },
           {
             "t": "2026-11-20",
-            "v": 24.1
+            "v": 24.09
           },
           {
             "t": "2026-11-23",
@@ -27386,23 +27382,23 @@
           {
             "t": "2026-12-23",
             "v": 22.61
+          },
+          {
+            "t": "2026-12-24",
+            "v": 22.02
           }
         ]
       },
       {
         "name": "VVIX",
         "desc": "VIX of VIX",
-        "current": 81.53,
-        "ma20": 98.29,
-        "vs_ma": -17.0,
+        "current": 79.12,
+        "ma20": 96.47,
+        "vs_ma": -18.0,
         "hi52": 140.44,
-        "lo52": 81.53,
+        "lo52": 79.12,
         "pct52": 0.0,
         "history": [
-          {
-            "t": "2026-08-18",
-            "v": 92.87
-          },
           {
             "t": "2026-08-19",
             "v": 86.53
@@ -27758,13 +27754,13 @@
           {
             "t": "2026-12-23",
             "v": 81.53
+          },
+          {
+            "t": "2026-12-24",
+            "v": 79.12
           }
         ],
         "ma_history": [
-          {
-            "t": "2026-08-18",
-            "v": 94.11
-          },
           {
             "t": "2026-08-19",
             "v": 93.66
@@ -28120,6 +28116,10 @@
           {
             "t": "2026-12-23",
             "v": 98.29
+          },
+          {
+            "t": "2026-12-24",
+            "v": 96.47
           }
         ]
       }
@@ -28337,7 +28337,7 @@
         "category": "Interest Rates",
         "last_date": "2026-12-24",
         "release_date": "2026-12-24",
-        "next_release": "2026-12-24",
+        "next_release": "2026-12-28",
         "forecast": null,
         "next_forecast": null
       }
@@ -34877,21 +34877,21 @@
   },
   "industries_sector_charts": {
     "Energy": "data/charts/vol_IndSec_Energy.png",
-    "Emerging Markets": "data/charts/vol_IndSec_Emerging_Markets.png",
-    "Industrials": "data/charts/vol_IndSec_Industrials.png",
-    "Broad Market": "data/charts/vol_IndSec_Broad_Market.png",
     "Health Care": "data/charts/vol_IndSec_Health_Care.png",
-    "Information Technology": "data/charts/vol_IndSec_Information_Technology.png",
-    "Financials": "data/charts/vol_IndSec_Financials.png",
-    "Utilities": "data/charts/vol_IndSec_Utilities.png",
     "Consumer Discretionary": "data/charts/vol_IndSec_Consumer_Discretionary.png",
+    "Information Technology": "data/charts/vol_IndSec_Information_Technology.png",
+    "Utilities": "data/charts/vol_IndSec_Utilities.png",
+    "Commodities": "data/charts/vol_IndSec_Commodities.png",
+    "Emerging Markets": "data/charts/vol_IndSec_Emerging_Markets.png",
+    "Broad Market": "data/charts/vol_IndSec_Broad_Market.png",
     "Materials": "data/charts/vol_IndSec_Materials.png",
     "Real Estate": "data/charts/vol_IndSec_Real_Estate.png",
-    "Commodities": "data/charts/vol_IndSec_Commodities.png"
+    "Industrials": "data/charts/vol_IndSec_Industrials.png",
+    "Financials": "data/charts/vol_IndSec_Financials.png"
   },
   "industries_sector_rs_charts": {},
   "etf_flow": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "baseline_as_of": "2026-06-09",
     "source": "OpenD daily NAV/units (live net creation-redemption); Bloomberg baseline = 52w reference only",
     "units": "USD millions",
