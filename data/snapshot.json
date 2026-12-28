@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-28T22:11:00.974470Z",
+  "built_at": "2026-12-28T22:41:25.558120Z",
   "groups": {
     "Indices": [
       {
@@ -11,7 +11,7 @@
         "wtd": -0.32,
         "ytd": 10.83,
         "stage": 4,
-        "vol_ratio": 0.62,
+        "vol_ratio": 0.64,
         "vol_chart": "data/charts/vol_QQQ.png",
         "atr_pct": 2.3,
         "dist_sma50_atr": 0.45,
@@ -117,14 +117,14 @@
         "sr": {
           "support": [
             {
-              "price": 495.36,
-              "score": 76,
-              "dist_pct": -1.7
+              "price": 494.35,
+              "score": 79,
+              "dist_pct": -1.9
             },
             {
-              "price": 481.1,
-              "score": 48,
-              "dist_pct": -4.6
+              "price": 480.19,
+              "score": 49,
+              "dist_pct": -4.7
             },
             {
               "price": 465.05,
@@ -134,9 +134,9 @@
           ],
           "resistance": [
             {
-              "price": 509.92,
-              "score": 57,
-              "dist_pct": 1.2
+              "price": 509.45,
+              "score": 58,
+              "dist_pct": 1.1
             },
             {
               "price": 525.25,
@@ -151,8 +151,8 @@
           ],
           "near": {
             "type": "resistance",
-            "price": 509.92,
-            "dist_pct": 1.2
+            "price": 509.45,
+            "dist_pct": 1.1
           }
         },
         "above_sma20": true,
@@ -222,7 +222,7 @@
             },
             {
               "price": 689.33,
-              "score": 86,
+              "score": 84,
               "dist_pct": -6.7
             }
           ],
@@ -275,7 +275,7 @@
         "wtd": -0.06,
         "ytd": 12.89,
         "stage": 2,
-        "vol_ratio": 0.84,
+        "vol_ratio": 0.85,
         "vol_chart": "data/charts/vol_RSP.png",
         "atr_pct": 1.2,
         "dist_sma50_atr": 0.44,
@@ -305,7 +305,7 @@
             },
             {
               "price": 196.27,
-              "score": 32,
+              "score": 31,
               "dist_pct": -9.9
             }
           ],
@@ -376,13 +376,13 @@
               "dist_pct": -0.9
             },
             {
-              "price": 258.51,
-              "score": 27,
-              "dist_pct": -3.3
+              "price": 258.58,
+              "score": 26,
+              "dist_pct": -3.2
             },
             {
               "price": 253.58,
-              "score": 28,
+              "score": 27,
               "dist_pct": -5.1
             }
           ],
@@ -466,7 +466,7 @@
             },
             {
               "price": 68.21,
-              "score": 31,
+              "score": 30,
               "dist_pct": -5.2
             },
             {
@@ -559,7 +559,7 @@
             },
             {
               "price": 125.47,
-              "score": 20,
+              "score": 19,
               "dist_pct": -6.4
             }
           ],
@@ -955,7 +955,7 @@
         "20d": 0.52,
         "wtd": -0.71,
         "ytd": 0.72,
-        "vol_ratio": 0.54,
+        "vol_ratio": 0.56,
         "vol_chart": "data/charts/vol_Glance_The_Software_7.png",
         "atr_pct": 3.8,
         "dist_sma50_atr": -1.15,
@@ -1039,7 +1039,7 @@
         "20d": 1.65,
         "wtd": -0.19,
         "ytd": 12.6,
-        "vol_ratio": 0.46,
+        "vol_ratio": 0.49,
         "vol_chart": "data/charts/vol_Glance_The_Toll_Road_7.png",
         "atr_pct": 1.8,
         "dist_sma50_atr": 2.04,
@@ -1095,7 +1095,7 @@
         "20d": 3.06,
         "wtd": -0.4,
         "ytd": -0.02,
-        "vol_ratio": 0.58,
+        "vol_ratio": 0.59,
         "vol_chart": "data/charts/vol_Glance_The_Defense_7.png",
         "atr_pct": 2.2,
         "dist_sma50_atr": 1.73,
@@ -1123,7 +1123,7 @@
         "20d": 2.76,
         "wtd": -0.17,
         "ytd": 13.47,
-        "vol_ratio": 0.51,
+        "vol_ratio": 0.53,
         "vol_chart": "data/charts/vol_Glance_The_Industrial_7.png",
         "atr_pct": 2.6,
         "dist_sma50_atr": 0.7,
@@ -1235,7 +1235,7 @@
         "20d": -8.65,
         "wtd": 0.16,
         "ytd": -10.12,
-        "vol_ratio": 0.55,
+        "vol_ratio": 0.56,
         "vol_chart": "data/charts/vol_Glance_The_Housing_7.png",
         "atr_pct": 2.7,
         "dist_sma50_atr": -0.73,
@@ -1263,7 +1263,7 @@
         "20d": -0.52,
         "wtd": -0.85,
         "ytd": 5.95,
-        "vol_ratio": 0.47,
+        "vol_ratio": 0.48,
         "vol_chart": "data/charts/vol_Glance_The_Old_Metals_7.png",
         "atr_pct": 3.3,
         "dist_sma50_atr": 0.11,
@@ -1271,7 +1271,7 @@
         "rs_chart": null,
         "long": [],
         "short": [],
-        "abc": "A",
+        "abc": "C",
         "stage": 2,
         "breadth": {
           "above_20": 2,
@@ -1291,7 +1291,7 @@
         "20d": 2.3,
         "wtd": -0.13,
         "ytd": -23.93,
-        "vol_ratio": 0.87,
+        "vol_ratio": 0.88,
         "vol_chart": "data/charts/vol_Glance_The_New_Metals_7.png",
         "atr_pct": 4.1,
         "dist_sma50_atr": -1.58,
@@ -1319,7 +1319,7 @@
         "20d": -2.42,
         "wtd": -0.23,
         "ytd": -7.85,
-        "vol_ratio": 0.49,
+        "vol_ratio": 0.5,
         "vol_chart": "data/charts/vol_Glance_The_Bank_7.png",
         "atr_pct": 2.2,
         "dist_sma50_atr": -1.48,
@@ -1347,7 +1347,7 @@
         "20d": -3.24,
         "wtd": 0.4,
         "ytd": 22.17,
-        "vol_ratio": 0.52,
+        "vol_ratio": 0.56,
         "vol_chart": "data/charts/vol_Glance_The_Health_7.png",
         "atr_pct": 2.3,
         "dist_sma50_atr": -1.09,
@@ -1403,7 +1403,7 @@
         "20d": -0.41,
         "wtd": 0.72,
         "ytd": 17.91,
-        "vol_ratio": 0.45,
+        "vol_ratio": 0.49,
         "vol_chart": "data/charts/vol_Glance_The_Freight_7.png",
         "atr_pct": 2.2,
         "dist_sma50_atr": 0.49,
@@ -1431,7 +1431,7 @@
         "20d": -5.77,
         "wtd": 0.4,
         "ytd": 10.24,
-        "vol_ratio": 0.47,
+        "vol_ratio": 0.49,
         "vol_chart": "data/charts/vol_Glance_The_Insurance_7.png",
         "atr_pct": 1.9,
         "dist_sma50_atr": -0.89,
@@ -1459,7 +1459,7 @@
         "20d": 4.57,
         "wtd": -0.33,
         "ytd": -2.18,
-        "vol_ratio": 0.55,
+        "vol_ratio": 0.56,
         "vol_chart": "data/charts/vol_Glance_The_Power_7.png",
         "atr_pct": 2.2,
         "dist_sma50_atr": 0.77,
@@ -1514,12 +1514,12 @@
           "support": [
             {
               "price": 147.5,
-              "score": 16,
+              "score": 15,
               "dist_pct": -11.9
             },
             {
               "price": 143.04,
-              "score": 24,
+              "score": 22,
               "dist_pct": -14.5
             },
             {
@@ -1604,7 +1604,7 @@
             },
             {
               "price": 158.77,
-              "score": 13,
+              "score": 12,
               "dist_pct": -6.4
             },
             {
@@ -1701,7 +1701,7 @@
           "resistance": [
             {
               "price": 117.25,
-              "score": 103,
+              "score": 102,
               "dist_pct": 0.2
             },
             {
@@ -1771,7 +1771,7 @@
           "support": [
             {
               "price": 54.49,
-              "score": 51,
+              "score": 50,
               "dist_pct": -2.7
             },
             {
@@ -1787,9 +1787,9 @@
           ],
           "resistance": [
             {
-              "price": 56.18,
+              "price": 56.24,
               "score": 65,
-              "dist_pct": 0.4
+              "dist_pct": 0.5
             },
             {
               "price": 57.41,
@@ -1804,8 +1804,8 @@
           ],
           "near": {
             "type": "resistance",
-            "price": 56.18,
-            "dist_pct": 0.4
+            "price": 56.24,
+            "dist_pct": 0.5
           }
         },
         "above_sma20": true,
@@ -1861,7 +1861,7 @@
           "support": [
             {
               "price": 43.53,
-              "score": 89,
+              "score": 88,
               "dist_pct": -0.2
             },
             {
@@ -1971,7 +1971,7 @@
           "resistance": [
             {
               "price": 119.62,
-              "score": 69,
+              "score": 68,
               "dist_pct": 0.9
             },
             {
@@ -2109,7 +2109,7 @@
         "wtd": 0.31,
         "ytd": 14.93,
         "stage": 2,
-        "vol_ratio": 0.54,
+        "vol_ratio": 0.55,
         "vol_chart": "data/charts/vol_XLP.png",
         "atr_pct": 1.5,
         "dist_sma50_atr": -0.49,
@@ -2196,7 +2196,7 @@
         "wtd": 0.28,
         "ytd": 8.13,
         "stage": 1,
-        "vol_ratio": 0.55,
+        "vol_ratio": 0.57,
         "vol_chart": "data/charts/vol_XLB.png",
         "atr_pct": 1.7,
         "dist_sma50_atr": -1.38,
@@ -2230,7 +2230,7 @@
             },
             {
               "price": 45.2,
-              "score": 14,
+              "score": 13,
               "dist_pct": -9.4
             }
           ],
@@ -2380,7 +2380,7 @@
         "wtd": -0.07,
         "ytd": 16.62,
         "stage": 2,
-        "vol_ratio": 0.47,
+        "vol_ratio": 0.48,
         "vol_chart": "data/charts/vol_XLV.png",
         "atr_pct": 1.5,
         "dist_sma50_atr": -0.28,
@@ -2401,13 +2401,13 @@
         "sr": {
           "support": [
             {
-              "price": 157.33,
+              "price": 157.28,
               "score": 52,
-              "dist_pct": -13.2
+              "dist_pct": -13.3
             },
             {
               "price": 152.85,
-              "score": 35,
+              "score": 34,
               "dist_pct": -15.7
             },
             {
@@ -2487,7 +2487,7 @@
             },
             {
               "price": 117.56,
-              "score": 21,
+              "score": 20,
               "dist_pct": -5.3
             },
             {
@@ -2575,7 +2575,7 @@
             },
             {
               "price": 125.47,
-              "score": 20,
+              "score": 19,
               "dist_pct": -6.4
             }
           ],
@@ -2633,7 +2633,7 @@
         "wtd": -0.38,
         "ytd": 12.99,
         "stage": 1,
-        "vol_ratio": 1.15,
+        "vol_ratio": 1.16,
         "vol_chart": "data/charts/vol_IJT.png",
         "atr_pct": 1.5,
         "dist_sma50_atr": -0.28,
@@ -2657,9 +2657,9 @@
               "dist_pct": -1.5
             },
             {
-              "price": 147.36,
+              "price": 149.74,
               "score": 27,
-              "dist_pct": -8.6
+              "dist_pct": -7.1
             },
             {
               "price": 143.69,
@@ -2741,7 +2741,7 @@
           "support": [
             {
               "price": 135.94,
-              "score": 21,
+              "score": 20,
               "dist_pct": -2.0
             },
             {
@@ -2834,7 +2834,7 @@
             },
             {
               "price": 68.21,
-              "score": 31,
+              "score": 30,
               "dist_pct": -5.2
             },
             {
@@ -3098,7 +3098,7 @@
             },
             {
               "price": 684.33,
-              "score": 47,
+              "score": 45,
               "dist_pct": -7.7
             }
           ],
@@ -3181,7 +3181,7 @@
             },
             {
               "price": 122.74,
-              "score": 39,
+              "score": 38,
               "dist_pct": -5.5
             },
             {
@@ -3241,7 +3241,7 @@
         "wtd": 0.72,
         "ytd": 21.05,
         "stage": 4,
-        "vol_ratio": 0.69,
+        "vol_ratio": 0.71,
         "vol_chart": "data/charts/vol_SMH.png",
         "atr_pct": 4.7,
         "dist_sma50_atr": -1.02,
@@ -3450,7 +3450,7 @@
             },
             {
               "price": 109.53,
-              "score": 15,
+              "score": 14,
               "dist_pct": 5.1
             },
             {
@@ -3522,12 +3522,12 @@
             },
             {
               "price": 51.65,
-              "score": 18,
+              "score": 17,
               "dist_pct": -12.9
             },
             {
               "price": 50.49,
-              "score": 21,
+              "score": 20,
               "dist_pct": -14.8
             }
           ],
@@ -3617,11 +3617,6 @@
           ],
           "resistance": [
             {
-              "price": 42.83,
-              "score": 17,
-              "dist_pct": 84.0
-            },
-            {
               "price": 46.29,
               "score": 17,
               "dist_pct": 98.9
@@ -3630,6 +3625,11 @@
               "price": 47.26,
               "score": 18,
               "dist_pct": 103.1
+            },
+            {
+              "price": 48.27,
+              "score": 17,
+              "dist_pct": 107.4
             }
           ]
         },
@@ -3789,7 +3789,7 @@
             },
             {
               "price": 48.91,
-              "score": 27,
+              "score": 25,
               "dist_pct": -8.6
             }
           ],
@@ -3843,7 +3843,7 @@
         "wtd": -2.35,
         "ytd": -38.14,
         "stage": 4,
-        "vol_ratio": 0.92,
+        "vol_ratio": 0.93,
         "vol_chart": "data/charts/vol_KWEB.png",
         "atr_pct": 2.1,
         "dist_sma50_atr": -1.11,
@@ -3960,19 +3960,19 @@
           ],
           "resistance": [
             {
-              "price": 87.0,
-              "score": 29,
-              "dist_pct": 13.1
-            },
-            {
               "price": 90.4,
               "score": 48,
               "dist_pct": 17.5
             },
             {
-              "price": 96.32,
+              "price": 96.08,
               "score": 30,
-              "dist_pct": 25.2
+              "dist_pct": 24.9
+            },
+            {
+              "price": 100.61,
+              "score": 36,
+              "dist_pct": 30.7
             }
           ],
           "near": {
@@ -4138,7 +4138,7 @@
           "resistance": [
             {
               "price": 28.74,
-              "score": 52,
+              "score": 51,
               "dist_pct": 2.7
             },
             {
@@ -4219,7 +4219,7 @@
             },
             {
               "price": 273.38,
-              "score": 39,
+              "score": 38,
               "dist_pct": -3.9
             },
             {
@@ -4327,7 +4327,7 @@
             },
             {
               "price": 88.87,
-              "score": 63,
+              "score": 62,
               "dist_pct": 4.5
             },
             {
@@ -4450,7 +4450,7 @@
         "wtd": -0.09,
         "ytd": -8.44,
         "stage": 1,
-        "vol_ratio": 1.0,
+        "vol_ratio": 1.02,
         "vol_chart": "data/charts/vol_XHB.png",
         "atr_pct": 2.2,
         "dist_sma50_atr": -1.93,
@@ -4494,7 +4494,7 @@
             },
             {
               "price": 108.14,
-              "score": 48,
+              "score": 47,
               "dist_pct": 13.0
             }
           ],
@@ -4566,7 +4566,7 @@
             },
             {
               "price": 171.21,
-              "score": 64,
+              "score": 63,
               "dist_pct": -22.4
             }
           ],
@@ -4666,8 +4666,8 @@
               "dist_pct": 4.6
             },
             {
-              "price": 62.95,
-              "score": 24,
+              "price": 62.92,
+              "score": 27,
               "dist_pct": 9.7
             }
           ]
@@ -4704,7 +4704,7 @@
         "wtd": -1.17,
         "ytd": 27.8,
         "stage": 2,
-        "vol_ratio": 0.84,
+        "vol_ratio": 0.87,
         "vol_chart": "data/charts/vol_XBI.png",
         "atr_pct": 2.4,
         "dist_sma50_atr": 0.2,
@@ -4727,19 +4727,19 @@
         "sr": {
           "support": [
             {
-              "price": 128.82,
-              "score": 29,
-              "dist_pct": -17.1
-            },
-            {
-              "price": 125.74,
-              "score": 35,
-              "dist_pct": -19.0
-            },
-            {
-              "price": 122.1,
+              "price": 153.39,
               "score": 25,
-              "dist_pct": -21.4
+              "dist_pct": -1.2
+            },
+            {
+              "price": 129.03,
+              "score": 25,
+              "dist_pct": -16.9
+            },
+            {
+              "price": 126.1,
+              "score": 35,
+              "dist_pct": -18.8
             }
           ],
           "resistance": [
@@ -4977,7 +4977,7 @@
           "support": [
             {
               "price": 60.09,
-              "score": 34,
+              "score": 33,
               "dist_pct": -3.4
             },
             {
@@ -5521,9 +5521,9 @@
               "dist_pct": 47.7
             },
             {
-              "price": 49.08,
-              "score": 22,
-              "dist_pct": 61.3
+              "price": 45.81,
+              "score": 21,
+              "dist_pct": 50.6
             },
             {
               "price": 55.0,
@@ -5678,7 +5678,7 @@
             },
             {
               "price": 90.72,
-              "score": 53,
+              "score": 52,
               "dist_pct": -7.5
             }
           ],
@@ -5919,7 +5919,7 @@
             },
             {
               "price": 26.37,
-              "score": 77,
+              "score": 76,
               "dist_pct": 3.4
             },
             {
@@ -6171,6 +6171,11 @@
         "sr": {
           "support": [
             {
+              "price": 27.41,
+              "score": 11,
+              "dist_pct": -2.3
+            },
+            {
               "price": 26.48,
               "score": 14,
               "dist_pct": -5.7
@@ -6179,11 +6184,6 @@
               "price": 23.56,
               "score": 11,
               "dist_pct": -16.0
-            },
-            {
-              "price": 22.98,
-              "score": 11,
-              "dist_pct": -18.1
             }
           ],
           "resistance": [
@@ -6325,7 +6325,7 @@
         "wtd": -1.36,
         "ytd": -10.58,
         "stage": 4,
-        "vol_ratio": 0.55,
+        "vol_ratio": 0.56,
         "vol_chart": "data/charts/vol_GDX.png",
         "atr_pct": 3.5,
         "dist_sma50_atr": -1.19,
@@ -6372,9 +6372,9 @@
               "dist_pct": 11.5
             },
             {
-              "price": 88.16,
-              "score": 36,
-              "dist_pct": 15.0
+              "price": 88.11,
+              "score": 37,
+              "dist_pct": 14.9
             },
             {
               "price": 98.65,
@@ -6536,7 +6536,7 @@
           "resistance": [
             {
               "price": 81.23,
-              "score": 56,
+              "score": 55,
               "dist_pct": 2.6
             },
             {
@@ -6608,7 +6608,7 @@
             },
             {
               "price": 104.63,
-              "score": 37,
+              "score": 36,
               "dist_pct": -9.5
             },
             {
@@ -6774,7 +6774,7 @@
           "support": [
             {
               "price": 43.53,
-              "score": 89,
+              "score": 88,
               "dist_pct": -0.2
             },
             {
@@ -6863,7 +6863,7 @@
           "support": [
             {
               "price": 66.89,
-              "score": 78,
+              "score": 77,
               "dist_pct": -0.8
             },
             {
@@ -7136,13 +7136,13 @@
               "dist_pct": -0.9
             },
             {
-              "price": 258.51,
-              "score": 27,
-              "dist_pct": -3.3
+              "price": 258.58,
+              "score": 26,
+              "dist_pct": -3.2
             },
             {
               "price": 253.58,
-              "score": 28,
+              "score": 27,
               "dist_pct": -5.1
             }
           ],
@@ -7407,14 +7407,14 @@
               "dist_pct": -3.6
             },
             {
-              "price": 71.4,
-              "score": 55,
-              "dist_pct": -5.8
-            },
-            {
               "price": 69.6,
               "score": 58,
               "dist_pct": -8.2
+            },
+            {
+              "price": 67.6,
+              "score": 53,
+              "dist_pct": -10.8
             }
           ],
           "resistance": [
@@ -7594,7 +7594,7 @@
           "resistance": [
             {
               "price": 480.42,
-              "score": 26,
+              "score": 24,
               "dist_pct": 3.6
             },
             {
@@ -7841,7 +7841,7 @@
             },
             {
               "price": 640.98,
-              "score": 39,
+              "score": 38,
               "dist_pct": -12.1
             },
             {
@@ -8104,7 +8104,7 @@
           "resistance": [
             {
               "price": 480.42,
-              "score": 26,
+              "score": 24,
               "dist_pct": 3.6
             },
             {
@@ -8455,9 +8455,9 @@
               "dist_pct": 5.9
             },
             {
-              "price": 311.49,
-              "score": 11,
-              "dist_pct": 10.5
+              "price": 310.37,
+              "score": 9,
+              "dist_pct": 10.1
             }
           ]
         },
@@ -8517,7 +8517,7 @@
             },
             {
               "price": 640.98,
-              "score": 39,
+              "score": 38,
               "dist_pct": -12.1
             },
             {
@@ -8600,7 +8600,7 @@
             },
             {
               "price": 208.0,
-              "score": 20,
+              "score": 19,
               "dist_pct": -47.2
             }
           ],
@@ -8733,7 +8733,7 @@
         "wtd": -0.17,
         "ytd": 178.81,
         "stage": 2,
-        "vol_ratio": 0.4,
+        "vol_ratio": 0.42,
         "vol_chart": "data/charts/vol_PANW.png",
         "atr_pct": 4.3,
         "dist_sma50_atr": 6.41,
@@ -8758,7 +8758,7 @@
             },
             {
               "price": 188.62,
-              "score": 21,
+              "score": 20,
               "dist_pct": -62.3
             },
             {
@@ -8811,7 +8811,7 @@
         "wtd": -0.64,
         "ytd": 23.21,
         "stage": 2,
-        "vol_ratio": 0.62,
+        "vol_ratio": 0.65,
         "vol_chart": "data/charts/vol_PLTR.png",
         "atr_pct": 3.7,
         "dist_sma50_atr": 3.86,
@@ -8831,7 +8831,7 @@
           "support": [
             {
               "price": 176.8,
-              "score": 25,
+              "score": 24,
               "dist_pct": -14.5
             },
             {
@@ -8972,7 +8972,7 @@
         "wtd": -0.41,
         "ytd": -38.48,
         "stage": 4,
-        "vol_ratio": 0.64,
+        "vol_ratio": 0.68,
         "vol_chart": "data/charts/vol_CRM.png",
         "atr_pct": 4.0,
         "dist_sma50_atr": -5.41,
@@ -9409,7 +9409,7 @@
             },
             {
               "price": 640.98,
-              "score": 39,
+              "score": 38,
               "dist_pct": -12.1
             },
             {
@@ -9721,7 +9721,7 @@
         "wtd": -1.31,
         "ytd": -26.55,
         "stage": 4,
-        "vol_ratio": 0.7,
+        "vol_ratio": 0.71,
         "vol_chart": "data/charts/vol_UBER.png",
         "atr_pct": 2.9,
         "dist_sma50_atr": -2.38,
@@ -9796,7 +9796,7 @@
         "wtd": -0.65,
         "ytd": 23.67,
         "stage": 2,
-        "vol_ratio": 0.6,
+        "vol_ratio": 0.61,
         "vol_chart": "data/charts/vol_PG.png",
         "atr_pct": 1.4,
         "dist_sma50_atr": 2.64,
@@ -9826,7 +9826,7 @@
             },
             {
               "price": 141.19,
-              "score": 27,
+              "score": 26,
               "dist_pct": -19.5
             }
           ],
@@ -9874,7 +9874,7 @@
         "wtd": 0.84,
         "ytd": 37.24,
         "stage": 2,
-        "vol_ratio": 0.49,
+        "vol_ratio": 0.51,
         "vol_chart": "data/charts/vol_KO.png",
         "atr_pct": 1.5,
         "dist_sma50_atr": -0.17,
@@ -9999,7 +9999,7 @@
             },
             {
               "price": 148.58,
-              "score": 31,
+              "score": 30,
               "dist_pct": 5.1
             },
             {
@@ -10303,9 +10303,9 @@
               "dist_pct": -1.7
             },
             {
-              "price": 117.35,
-              "score": 40,
-              "dist_pct": -5.6
+              "price": 117.27,
+              "score": 36,
+              "dist_pct": -5.7
             },
             {
               "price": 114.16,
@@ -10544,14 +10544,14 @@
               "dist_pct": 0.8
             },
             {
-              "price": 59.61,
-              "score": 27,
-              "dist_pct": 4.9
+              "price": 59.7,
+              "score": 28,
+              "dist_pct": 5.1
             },
             {
-              "price": 60.69,
-              "score": 14,
-              "dist_pct": 6.8
+              "price": 60.76,
+              "score": 13,
+              "dist_pct": 6.9
             }
           ],
           "near": {
@@ -10591,7 +10591,7 @@
         "wtd": -0.03,
         "ytd": 19.35,
         "stage": 2,
-        "vol_ratio": 0.34,
+        "vol_ratio": 0.4,
         "vol_chart": "data/charts/vol_CME.png",
         "atr_pct": 1.5,
         "dist_sma50_atr": 2.4,
@@ -10669,7 +10669,7 @@
         "wtd": 0.09,
         "ytd": 13.78,
         "stage": 2,
-        "vol_ratio": 0.34,
+        "vol_ratio": 0.36,
         "vol_chart": "data/charts/vol_ICE.png",
         "atr_pct": 1.7,
         "dist_sma50_atr": 3.11,
@@ -10689,7 +10689,7 @@
           "support": [
             {
               "price": 161.93,
-              "score": 51,
+              "score": 50,
               "dist_pct": -11.0
             },
             {
@@ -10835,7 +10835,7 @@
         "wtd": -0.27,
         "ytd": 15.4,
         "stage": 2,
-        "vol_ratio": 0.51,
+        "vol_ratio": 0.63,
         "vol_chart": "data/charts/vol_MSCI.png",
         "atr_pct": 1.9,
         "dist_sma50_atr": 1.35,
@@ -10864,9 +10864,9 @@
               "dist_pct": -12.6
             },
             {
-              "price": 553.49,
-              "score": 48,
-              "dist_pct": -15.1
+              "price": 553.3,
+              "score": 46,
+              "dist_pct": -15.2
             }
           ],
           "resistance": [
@@ -11513,7 +11513,7 @@
         "wtd": -0.19,
         "ytd": 25.46,
         "stage": 2,
-        "vol_ratio": 0.54,
+        "vol_ratio": 0.55,
         "vol_chart": "data/charts/vol_LMT.png",
         "atr_pct": 2.2,
         "dist_sma50_atr": 1.75,
@@ -11601,7 +11601,7 @@
         "wtd": -0.53,
         "ytd": 12.28,
         "stage": 2,
-        "vol_ratio": 0.62,
+        "vol_ratio": 0.67,
         "vol_chart": "data/charts/vol_RTX.png",
         "atr_pct": 1.9,
         "dist_sma50_atr": 2.88,
@@ -11689,7 +11689,7 @@
         "wtd": -0.34,
         "ytd": -0.92,
         "stage": 2,
-        "vol_ratio": 0.51,
+        "vol_ratio": 0.52,
         "vol_chart": "data/charts/vol_NOC.png",
         "atr_pct": 2.3,
         "dist_sma50_atr": 2.01,
@@ -11708,13 +11708,13 @@
         "sr": {
           "support": [
             {
-              "price": 575.77,
-              "score": 44,
-              "dist_pct": -0.8
+              "price": 572.57,
+              "score": 32,
+              "dist_pct": -1.3
             },
             {
               "price": 558.29,
-              "score": 47,
+              "score": 46,
               "dist_pct": -3.8
             },
             {
@@ -11725,6 +11725,11 @@
           ],
           "resistance": [
             {
+              "price": 584.97,
+              "score": 26,
+              "dist_pct": 0.8
+            },
+            {
               "price": 677.44,
               "score": 20,
               "dist_pct": 16.7
@@ -11733,17 +11738,12 @@
               "price": 693.98,
               "score": 19,
               "dist_pct": 19.6
-            },
-            {
-              "price": 709.87,
-              "score": 12,
-              "dist_pct": 22.3
             }
           ],
           "near": {
-            "type": "support",
-            "price": 575.77,
-            "dist_pct": -0.8
+            "type": "resistance",
+            "price": 584.97,
+            "dist_pct": 0.8
           }
         },
         "above_sma20": true,
@@ -11807,7 +11807,7 @@
             },
             {
               "price": 343.55,
-              "score": 76,
+              "score": 75,
               "dist_pct": -9.7
             }
           ],
@@ -11938,7 +11938,7 @@
         "wtd": -0.52,
         "ytd": -10.24,
         "stage": 3,
-        "vol_ratio": 0.6,
+        "vol_ratio": 0.61,
         "vol_chart": "data/charts/vol_LHX.png",
         "atr_pct": 2.1,
         "dist_sma50_atr": 1.69,
@@ -11975,7 +11975,7 @@
           "resistance": [
             {
               "price": 293.97,
-              "score": 26,
+              "score": 25,
               "dist_pct": 7.6
             },
             {
@@ -12116,7 +12116,7 @@
         "wtd": -0.42,
         "ytd": -2.02,
         "stage": 4,
-        "vol_ratio": 0.62,
+        "vol_ratio": 0.63,
         "vol_chart": "data/charts/vol_CAT.png",
         "atr_pct": 3.3,
         "dist_sma50_atr": -0.62,
@@ -12375,7 +12375,7 @@
         "wtd": 0.26,
         "ytd": 7.18,
         "stage": 2,
-        "vol_ratio": 0.42,
+        "vol_ratio": 0.49,
         "vol_chart": "data/charts/vol_PH.png",
         "atr_pct": 2.2,
         "dist_sma50_atr": 1.27,
@@ -12575,7 +12575,7 @@
               "dist_pct": -10.8
             },
             {
-              "price": 307.81,
+              "price": 307.79,
               "score": 36,
               "dist_pct": -14.3
             }
@@ -12629,7 +12629,7 @@
         "wtd": -0.89,
         "ytd": -1.06,
         "stage": 4,
-        "vol_ratio": 0.56,
+        "vol_ratio": 0.57,
         "vol_chart": "data/charts/vol_TT.png",
         "atr_pct": 2.7,
         "dist_sma50_atr": -1.99,
@@ -12649,7 +12649,7 @@
           "support": [
             {
               "price": 392.43,
-              "score": 36,
+              "score": 35,
               "dist_pct": -0.3
             },
             {
@@ -12822,7 +12822,7 @@
           "support": [
             {
               "price": 358.75,
-              "score": 27,
+              "score": 26,
               "dist_pct": -11.2
             },
             {
@@ -13257,7 +13257,7 @@
           "support": [
             {
               "price": 84.53,
-              "score": 14,
+              "score": 13,
               "dist_pct": -47.8
             },
             {
@@ -13439,14 +13439,14 @@
               "dist_pct": -1.9
             },
             {
+              "price": 289.38,
+              "score": 5,
+              "dist_pct": -4.8
+            },
+            {
               "price": 262.83,
               "score": 6,
               "dist_pct": -13.5
-            },
-            {
-              "price": 255.96,
-              "score": 5,
-              "dist_pct": -15.8
             }
           ],
           "resistance": [
@@ -13586,7 +13586,7 @@
         "wtd": 2.28,
         "ytd": -88.88,
         "stage": 4,
-        "vol_ratio": 0.54,
+        "vol_ratio": 0.56,
         "vol_chart": "data/charts/vol_KLAC.png",
         "atr_pct": 6.0,
         "dist_sma50_atr": -0.62,
@@ -14022,14 +14022,14 @@
               "dist_pct": -4.9
             },
             {
+              "price": 171.05,
+              "score": 9,
+              "dist_pct": -8.8
+            },
+            {
               "price": 167.06,
               "score": 10,
               "dist_pct": -10.9
-            },
-            {
-              "price": 161.91,
-              "score": 9,
-              "dist_pct": -13.7
             }
           ],
           "resistance": [
@@ -14081,7 +14081,7 @@
         "wtd": 0.68,
         "ytd": -43.45,
         "stage": 4,
-        "vol_ratio": 0.44,
+        "vol_ratio": 0.46,
         "vol_chart": "data/charts/vol_APH.png",
         "atr_pct": 3.9,
         "dist_sma50_atr": 0.53,
@@ -14448,7 +14448,7 @@
           "support": [
             {
               "price": 332.27,
-              "score": 24,
+              "score": 23,
               "dist_pct": -1.1
             },
             {
@@ -14664,7 +14664,7 @@
         "wtd": 0.66,
         "ytd": -1.54,
         "stage": 2,
-        "vol_ratio": 0.36,
+        "vol_ratio": 0.38,
         "vol_chart": "data/charts/vol_VMC.png",
         "atr_pct": 2.4,
         "dist_sma50_atr": 1.25,
@@ -14701,7 +14701,7 @@
           "resistance": [
             {
               "price": 296.07,
-              "score": 55,
+              "score": 54,
               "dist_pct": 2.8
             },
             {
@@ -14752,7 +14752,7 @@
         "wtd": 0.08,
         "ytd": -10.71,
         "stage": 2,
-        "vol_ratio": 0.52,
+        "vol_ratio": 0.53,
         "vol_chart": "data/charts/vol_MLM.png",
         "atr_pct": 2.4,
         "dist_sma50_atr": 2.63,
@@ -14799,7 +14799,7 @@
             },
             {
               "price": 626.03,
-              "score": 21,
+              "score": 20,
               "dist_pct": 10.5
             }
           ],
@@ -14840,7 +14840,7 @@
         "wtd": -0.59,
         "ytd": 5.16,
         "stage": 2,
-        "vol_ratio": 0.43,
+        "vol_ratio": 0.45,
         "vol_chart": "data/charts/vol_SHW.png",
         "atr_pct": 2.3,
         "dist_sma50_atr": -0.18,
@@ -14865,7 +14865,7 @@
             },
             {
               "price": 328.37,
-              "score": 51,
+              "score": 49,
               "dist_pct": -4.8
             },
             {
@@ -15011,7 +15011,7 @@
         "wtd": 0.15,
         "ytd": -11.0,
         "stage": 3,
-        "vol_ratio": 0.53,
+        "vol_ratio": 0.55,
         "vol_chart": "data/charts/vol_LOW.png",
         "atr_pct": 2.2,
         "dist_sma50_atr": -0.17,
@@ -15057,9 +15057,9 @@
               "dist_pct": 7.8
             },
             {
-              "price": 243.61,
+              "price": 243.57,
               "score": 31,
-              "dist_pct": 10.9
+              "dist_pct": 10.8
             }
           ]
         },
@@ -15096,7 +15096,7 @@
         "wtd": -0.65,
         "ytd": 6.68,
         "stage": 1,
-        "vol_ratio": 0.47,
+        "vol_ratio": 0.49,
         "vol_chart": "data/charts/vol_NEM.png",
         "atr_pct": 3.2,
         "dist_sma50_atr": -0.57,
@@ -15126,7 +15126,7 @@
             },
             {
               "price": 97.66,
-              "score": 15,
+              "score": 14,
               "dist_pct": -9.6
             }
           ],
@@ -15536,7 +15536,7 @@
         "wtd": -0.73,
         "ytd": 16.75,
         "stage": 2,
-        "vol_ratio": 0.55,
+        "vol_ratio": 0.6,
         "vol_chart": "data/charts/vol_RGLD.png",
         "atr_pct": 2.9,
         "dist_sma50_atr": 1.13,
@@ -15565,9 +15565,9 @@
               "dist_pct": -10.9
             },
             {
-              "price": 225.2,
+              "price": 225.25,
               "score": 25,
-              "dist_pct": -12.8
+              "dist_pct": -12.7
             }
           ],
           "resistance": [
@@ -15666,7 +15666,7 @@
             },
             {
               "price": 39.43,
-              "score": 23,
+              "score": 22,
               "dist_pct": 43.5
             },
             {
@@ -15714,7 +15714,7 @@
         "wtd": 0.57,
         "ytd": -0.89,
         "stage": 4,
-        "vol_ratio": 0.56,
+        "vol_ratio": 0.57,
         "vol_chart": "data/charts/vol_FCX.png",
         "atr_pct": 3.8,
         "dist_sma50_atr": -2.33,
@@ -15739,7 +15739,7 @@
             },
             {
               "price": 46.86,
-              "score": 1,
+              "score": 0,
               "dist_pct": -9.0
             },
             {
@@ -15802,7 +15802,7 @@
         "wtd": 0.08,
         "ytd": -3.96,
         "stage": 4,
-        "vol_ratio": 0.46,
+        "vol_ratio": 0.47,
         "vol_chart": "data/charts/vol_SCCO.png",
         "atr_pct": 3.6,
         "dist_sma50_atr": -3.0,
@@ -15822,7 +15822,7 @@
           "support": [
             {
               "price": 142.0,
-              "score": 14,
+              "score": 12,
               "dist_pct": -0.6
             },
             {
@@ -16154,7 +16154,7 @@
         "wtd": 1.28,
         "ytd": -23.43,
         "stage": 4,
-        "vol_ratio": 2.74,
+        "vol_ratio": 2.76,
         "vol_chart": "data/charts/vol_MP.png",
         "atr_pct": 7.6,
         "dist_sma50_atr": 1.61,
@@ -16279,7 +16279,7 @@
             },
             {
               "price": 52.49,
-              "score": 25,
+              "score": 24,
               "dist_pct": 56.2
             },
             {
@@ -16363,9 +16363,9 @@
           ],
           "resistance": [
             {
-              "price": 333.77,
-              "score": 51,
-              "dist_pct": 7.2
+              "price": 335.47,
+              "score": 53,
+              "dist_pct": 7.7
             },
             {
               "price": 344.05,
@@ -16447,7 +16447,7 @@
             },
             {
               "price": 919.17,
-              "score": 42,
+              "score": 41,
               "dist_pct": 12.5
             },
             {
@@ -16571,7 +16571,7 @@
         "wtd": -0.46,
         "ytd": -15.59,
         "stage": 4,
-        "vol_ratio": 0.36,
+        "vol_ratio": 0.4,
         "vol_chart": "data/charts/vol_BAC.png",
         "atr_pct": 2.0,
         "dist_sma50_atr": -1.41,
@@ -16654,7 +16654,7 @@
         "wtd": -0.29,
         "ytd": -16.38,
         "stage": 1,
-        "vol_ratio": 0.52,
+        "vol_ratio": 0.53,
         "vol_chart": "data/charts/vol_WFC.png",
         "atr_pct": 2.1,
         "dist_sma50_atr": -1.04,
@@ -16742,7 +16742,7 @@
         "wtd": -0.04,
         "ytd": 5.2,
         "stage": 2,
-        "vol_ratio": 0.53,
+        "vol_ratio": 0.55,
         "vol_chart": "data/charts/vol_BLK.png",
         "atr_pct": 2.1,
         "dist_sma50_atr": -0.25,
@@ -16767,7 +16767,7 @@
             },
             {
               "price": 1094.18,
-              "score": 57,
+              "score": 56,
               "dist_pct": -4.1
             },
             {
@@ -16830,7 +16830,7 @@
         "wtd": -0.15,
         "ytd": -5.6,
         "stage": 4,
-        "vol_ratio": 0.53,
+        "vol_ratio": 0.57,
         "vol_chart": "data/charts/vol_C.png",
         "atr_pct": 2.3,
         "dist_sma50_atr": -1.89,
@@ -16920,7 +16920,7 @@
         "wtd": 1.39,
         "ytd": 5.59,
         "stage": 4,
-        "vol_ratio": 0.6,
+        "vol_ratio": 0.66,
         "vol_chart": "data/charts/vol_UNH.png",
         "atr_pct": 2.8,
         "dist_sma50_atr": -1.9,
@@ -16940,7 +16940,7 @@
           "support": [
             {
               "price": 346.52,
-              "score": 24,
+              "score": 23,
               "dist_pct": -2.4
             },
             {
@@ -17003,7 +17003,7 @@
         "wtd": -0.26,
         "ytd": 24.61,
         "stage": 2,
-        "vol_ratio": 0.46,
+        "vol_ratio": 0.47,
         "vol_chart": "data/charts/vol_LLY.png",
         "atr_pct": 2.3,
         "dist_sma50_atr": -0.57,
@@ -17091,7 +17091,7 @@
         "wtd": 0.2,
         "ytd": 27.87,
         "stage": 2,
-        "vol_ratio": 0.6,
+        "vol_ratio": 0.61,
         "vol_chart": "data/charts/vol_ABBV.png",
         "atr_pct": 2.0,
         "dist_sma50_atr": 0.69,
@@ -17286,14 +17286,14 @@
               "dist_pct": -0.5
             },
             {
-              "price": 25.92,
-              "score": 51,
-              "dist_pct": -3.0
+              "price": 25.95,
+              "score": 41,
+              "dist_pct": -2.9
             },
             {
-              "price": 25.2,
-              "score": 42,
-              "dist_pct": -5.7
+              "price": 25.25,
+              "score": 40,
+              "dist_pct": -5.5
             }
           ],
           "resistance": [
@@ -17350,7 +17350,7 @@
         "wtd": -0.46,
         "ytd": 29.84,
         "stage": 2,
-        "vol_ratio": 0.39,
+        "vol_ratio": 0.45,
         "vol_chart": "data/charts/vol_MRK.png",
         "atr_pct": 2.3,
         "dist_sma50_atr": -1.27,
@@ -17433,7 +17433,7 @@
         "wtd": 1.39,
         "ytd": 36.18,
         "stage": 2,
-        "vol_ratio": 0.52,
+        "vol_ratio": 0.65,
         "vol_chart": "data/charts/vol_GILD.png",
         "atr_pct": 2.4,
         "dist_sma50_atr": -0.06,
@@ -17631,7 +17631,7 @@
             },
             {
               "price": 576.4,
-              "score": 26,
+              "score": 25,
               "dist_pct": -20.7
             },
             {
@@ -17720,7 +17720,7 @@
             },
             {
               "price": 125.09,
-              "score": 25,
+              "score": 23,
               "dist_pct": 16.3
             }
           ],
@@ -17896,7 +17896,7 @@
             },
             {
               "price": 357.17,
-              "score": 33,
+              "score": 32,
               "dist_pct": 19.4
             }
           ]
@@ -18035,7 +18035,7 @@
           "support": [
             {
               "price": 233.35,
-              "score": 32,
+              "score": 31,
               "dist_pct": -2.4
             },
             {
@@ -18183,7 +18183,7 @@
         "wtd": 0.63,
         "ytd": 37.36,
         "stage": 2,
-        "vol_ratio": 0.46,
+        "vol_ratio": 0.55,
         "vol_chart": "data/charts/vol_CSX.png",
         "atr_pct": 1.9,
         "dist_sma50_atr": -0.5,
@@ -18271,7 +18271,7 @@
         "wtd": 1.43,
         "ytd": 7.79,
         "stage": 3,
-        "vol_ratio": 0.47,
+        "vol_ratio": 0.65,
         "vol_chart": "data/charts/vol_FDX.png",
         "atr_pct": 2.2,
         "dist_sma50_atr": 0.91,
@@ -18389,7 +18389,7 @@
             },
             {
               "price": 99.75,
-              "score": 45,
+              "score": 44,
               "dist_pct": -13.6
             }
           ],
@@ -18472,7 +18472,7 @@
             },
             {
               "price": 160.55,
-              "score": 8,
+              "score": 7,
               "dist_pct": -7.0
             }
           ],
@@ -18786,7 +18786,7 @@
         "wtd": 0.22,
         "ytd": 17.33,
         "stage": 2,
-        "vol_ratio": 0.41,
+        "vol_ratio": 0.44,
         "vol_chart": "data/charts/vol_CB.png",
         "atr_pct": 1.5,
         "dist_sma50_atr": -0.42,
@@ -18910,9 +18910,9 @@
               "dist_pct": 3.2
             },
             {
-              "price": 351.51,
-              "score": 43,
-              "dist_pct": 6.4
+              "price": 350.96,
+              "score": 42,
+              "dist_pct": 6.3
             },
             {
               "price": 359.57,
@@ -18957,7 +18957,7 @@
         "wtd": 0.52,
         "ytd": -7.64,
         "stage": 3,
-        "vol_ratio": 0.55,
+        "vol_ratio": 0.6,
         "vol_chart": "data/charts/vol_AIG.png",
         "atr_pct": 1.7,
         "dist_sma50_atr": -1.3,
@@ -19003,9 +19003,9 @@
               "dist_pct": 4.4
             },
             {
-              "price": 85.93,
-              "score": 15,
-              "dist_pct": 10.4
+              "price": 83.07,
+              "score": 13,
+              "dist_pct": 6.7
             }
           ],
           "near": {
@@ -19045,7 +19045,7 @@
         "wtd": 0.63,
         "ytd": 15.49,
         "stage": 1,
-        "vol_ratio": 0.49,
+        "vol_ratio": 0.5,
         "vol_chart": "data/charts/vol_MET.png",
         "atr_pct": 2.4,
         "dist_sma50_atr": -2.18,
@@ -19133,7 +19133,7 @@
         "wtd": 0.51,
         "ytd": 6.03,
         "stage": 1,
-        "vol_ratio": 0.59,
+        "vol_ratio": 0.6,
         "vol_chart": "data/charts/vol_AFL.png",
         "atr_pct": 1.9,
         "dist_sma50_atr": -2.24,
@@ -19158,7 +19158,7 @@
             },
             {
               "price": 109.83,
-              "score": 55,
+              "score": 53,
               "dist_pct": -6.0
             },
             {
@@ -19216,7 +19216,7 @@
         "wtd": 0.18,
         "ytd": 35.58,
         "stage": 2,
-        "vol_ratio": 0.37,
+        "vol_ratio": 0.41,
         "vol_chart": "data/charts/vol_TRV.png",
         "atr_pct": 1.8,
         "dist_sma50_atr": -1.23,
@@ -19389,7 +19389,7 @@
         "wtd": 0.05,
         "ytd": 8.32,
         "stage": 3,
-        "vol_ratio": 0.53,
+        "vol_ratio": 0.54,
         "vol_chart": "data/charts/vol_SO.png",
         "atr_pct": 1.4,
         "dist_sma50_atr": 0.87,
@@ -19419,7 +19419,7 @@
             },
             {
               "price": 85.3,
-              "score": 22,
+              "score": 21,
               "dist_pct": -9.7
             }
           ],
@@ -19726,7 +19726,7 @@
         "wtd": 0.13,
         "ytd": 9.58,
         "stage": 1,
-        "vol_ratio": 0.78,
+        "vol_ratio": 0.86,
         "vol_chart": "data/charts/vol_AEP.png",
         "atr_pct": 1.6,
         "dist_sma50_atr": -0.1,
@@ -19814,7 +19814,7 @@
         "wtd": -0.21,
         "ytd": -11.75,
         "stage": 4,
-        "vol_ratio": 0.58,
+        "vol_ratio": 0.59,
         "vol_chart": "data/charts/vol_SRE.png",
         "atr_pct": 1.8,
         "dist_sma50_atr": -0.83,
@@ -28568,32 +28568,32 @@
     "VLUE": {
       "name": "Value",
       "regime": "BEAR",
-      "zscore": -0.82,
-      "days_in_regime": 64
+      "zscore": -0.93,
+      "days_in_regime": 73
     },
     "MTUM": {
       "name": "Momentum",
       "regime": "BEAR",
-      "zscore": -1.4,
-      "days_in_regime": 37
+      "zscore": -1.97,
+      "days_in_regime": 81
     },
     "QUAL": {
       "name": "Quality",
       "regime": "BEAR",
-      "zscore": -2.13,
-      "days_in_regime": 260
+      "zscore": -2.09,
+      "days_in_regime": 170
     },
     "SIZE": {
       "name": "Size",
       "regime": "BULL",
-      "zscore": 0.05,
-      "days_in_regime": 9
+      "zscore": 0.2,
+      "days_in_regime": 19
     },
     "IWF": {
       "name": "Growth",
       "regime": "BULL",
-      "zscore": 0.12,
-      "days_in_regime": 14
+      "zscore": 0.08,
+      "days_in_regime": 10
     }
   },
   "options_intel": {
@@ -34878,18 +34878,18 @@
     }
   },
   "industries_sector_charts": {
-    "Real Estate": "data/charts/vol_IndSec_Real_Estate.png",
     "Consumer Discretionary": "data/charts/vol_IndSec_Consumer_Discretionary.png",
-    "Commodities": "data/charts/vol_IndSec_Commodities.png",
-    "Industrials": "data/charts/vol_IndSec_Industrials.png",
-    "Energy": "data/charts/vol_IndSec_Energy.png",
-    "Materials": "data/charts/vol_IndSec_Materials.png",
-    "Broad Market": "data/charts/vol_IndSec_Broad_Market.png",
-    "Financials": "data/charts/vol_IndSec_Financials.png",
-    "Health Care": "data/charts/vol_IndSec_Health_Care.png",
     "Information Technology": "data/charts/vol_IndSec_Information_Technology.png",
+    "Commodities": "data/charts/vol_IndSec_Commodities.png",
+    "Financials": "data/charts/vol_IndSec_Financials.png",
+    "Materials": "data/charts/vol_IndSec_Materials.png",
+    "Industrials": "data/charts/vol_IndSec_Industrials.png",
+    "Broad Market": "data/charts/vol_IndSec_Broad_Market.png",
+    "Energy": "data/charts/vol_IndSec_Energy.png",
     "Emerging Markets": "data/charts/vol_IndSec_Emerging_Markets.png",
-    "Utilities": "data/charts/vol_IndSec_Utilities.png"
+    "Utilities": "data/charts/vol_IndSec_Utilities.png",
+    "Health Care": "data/charts/vol_IndSec_Health_Care.png",
+    "Real Estate": "data/charts/vol_IndSec_Real_Estate.png"
   },
   "industries_sector_rs_charts": {},
   "etf_flow": {
